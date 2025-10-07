@@ -30,7 +30,7 @@ A Flutter mobile application for water delivery drivers to manage and track deli
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repository-url>
+   git clone (https://github.com/EuniceNzilani/water-delivery)
    cd water-delivery-app
    ```
 
@@ -112,7 +112,8 @@ The app currently uses a simulated SMS service. To integrate with a real SMS pro
 dependencies:
   flutter:
     sdk: flutter
-  # Add any additional dependencies here
+    http: ^1.1.0
+    cupertino_icons: ^1.0.8
 ```
 
 ## 🔐 Security Notes
@@ -122,42 +123,16 @@ dependencies:
 - Secure API keys and sensitive data using environment variables
 - Implement proper error handling and validation
 
-## 🚀 Future Enhancements
 
-- [ ] Real backend integration
-- [ ] GPS tracking for drivers
-- [ ] Route optimization
-- [ ] Real-time delivery updates
-- [ ] Customer rating system
-- [ ] Payment integration
-- [ ] Push notifications
-- [ ] Delivery history and analytics
-- [ ] Multi-language support
 
 ## 📝 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 👥 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the project
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
 
 ## 📧 Contact
 
-For questions or support, please contact your development team.
+For questions or support, please contacteunicenzilani881@gmail.com
 
-## 🙏 Acknowledgments
-
-- Flutter team for the amazing framework
-- Material Design team for design guidelines
-- All contributors and testers
-
----
 
 **Made with ❤️ for water delivery drivers**
