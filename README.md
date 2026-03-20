@@ -136,3 +136,24 @@ For questions or support, please contacteunicenzilani881@gmail.com
 
 
 **Made with ❤️ for water delivery drivers**
+
+
+## 🚀 Push to GitHub
+
+Follow these steps to push this repository to GitHub (replace `USERNAME/REPO` with your GitHub repo):
+
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/USERNAME/REPO.git
+git push -u origin main
+```
+
+If you already have a remote, update the `remote` URL and push the current branch:
+
+```bash
+git remote set-url origin https://github.com/USERNAME/REPO.git
+git push -u origin main
+```

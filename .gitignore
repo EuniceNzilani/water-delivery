@@ -1,3 +1,28 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+/.pub-cache/
+/.packages
+.packages
+pubspec.lock
+build/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Pods/
+android/.gradle/
+android/app/build/
+**/GeneratedPluginRegistrant.*
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
 # Miscellaneous
 *.class
 *.log
